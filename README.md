@@ -38,11 +38,11 @@ This allows **fatigue-aware analysis and design optimization** to be performed *
 
 ---
 
-<h3 align="center">⚠️ The FLOAT-redesigned tower is being adopted by the official <a href="https://iea-wind.org/task55/">IEA Wind Task 55 REFWIND</a> reference turbine.</h3>
+<h3 align="center">The FLOAT-redesigned tower is now part of the official <a href="https://iea-wind.org/task55/">IEA Wind Task 55 REFWIND</a> reference turbine.</h3>
 
 <p align="center">
-  Track its integration into the <strong>IEA 22-MW offshore reference wind turbine</strong> in
-  <a href="https://github.com/IEAWindSystems/IEA-22-280-RWT/pull/164">IEAWindSystems/IEA-22-280-RWT PR #164</a>.
+  It was merged into the <strong>IEA 22-MW offshore reference wind turbine</strong> in
+  <a href="https://github.com/IEAWindSystems/IEA-22-280-RWT/pull/164">IEAWindSystems/IEA-22-280-RWT PR #164</a> (June 2026).
 </p>
 
 ---
