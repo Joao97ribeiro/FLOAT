@@ -4,19 +4,30 @@
 
 # FLOAT: Fatigue-Aware Design Optimization of Floating Offshore Wind Turbine Towers
 <p align="center">
+  <a href="https://doi.org/10.1016/j.oceaneng.2026.126285">
+    <img src="https://img.shields.io/badge/Ocean%20Engineering-2026-294366.svg">
+  </a>
   <a href="https://arxiv.org/abs/2601.01657">
     <img src="https://img.shields.io/badge/arXiv-2601.01657-b31b1b.svg">
   </a>
   <a href="https://joao97ribeiro.github.io/FLOAT/">
     <img src="https://img.shields.io/badge/project-page-2c5282.svg">
   </a>
-  <a href="https://github.com/Joao97ribeiro/FLOAT-22-280-RWT-Semi">
-    <img src="https://img.shields.io/badge/tower-FLOAT--22--280--RWT--Semi-1f6feb.svg">
+  <a href="https://github.com/IEAWindSystems/IEA-22-280-RWT">
+    <img src="https://img.shields.io/badge/tower-IEA--22--280--RWT%20(official)-1f6feb.svg">
   </a>
   <a href="https://www.apache.org/licenses/LICENSE-2.0">
     <img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg">
   </a>
 </p>
+
+> [!IMPORTANT]
+> **The FLOAT tower is now part of the official IEA 22 MW floating reference turbine**
+> ([IEA Wind Task 55 REFWIND](https://iea-wind.org/task55/), merged in [IEA-22-280-RWT PR #164](https://github.com/IEAWindSystems/IEA-22-280-RWT/pull/164), June 2026).
+>
+> From the [IEA Wind Task 55 Annual Report 2025](https://iea-wind.org/annual-report-2025-task-55/):
+> *"…a team at the Massachusetts Institute of Technology (MIT) successfully redesigned the floating tower to address critical fatigue constraints; their new design solution was independently verified by the original Task 55 designers, passed all expert checks…"*
+
 
 <p align="center"><strong>Fast tower fatigue estimation during design optimization, without rerunning high-fidelity simulations.</strong></p>
 
@@ -38,19 +49,10 @@ This allows **fatigue-aware analysis and design optimization** to be performed *
 
 ---
 
-<h3 align="center">⚠️ The FLOAT-redesigned tower is being adopted by the official <a href="https://iea-wind.org/task55/">IEA Wind Task 55 REFWIND</a> reference turbine.</h3>
-
-<p align="center">
-  Track its integration into the <strong>IEA 22-MW offshore reference wind turbine</strong> in
-  <a href="https://github.com/IEAWindSystems/IEA-22-280-RWT/pull/164">IEAWindSystems/IEA-22-280-RWT PR #164</a>.
-</p>
-
----
-
 
 ## FLOAT Paper 
 
-**FLOAT** is presented in the following scientific paper, where the methodology implemented in this repository is fully described and validated: [**FLOAT: Fatigue-Aware Design Optimization of Wind Turbine Towers**](https://arxiv.org/abs/2601.01657).
+**FLOAT** is presented in the following scientific paper, where the methodology implemented in this repository is fully described and validated: [**FLOAT: Fatigue-aware design optimization of Floating Offshore Wind Turbine towers**](https://doi.org/10.1016/j.oceaneng.2026.126285), *Ocean Engineering* 362, 126285 (2026). Preprint: [arXiv:2601.01657](https://arxiv.org/abs/2601.01657).
 
 <p align="center">
   <img src="./images/float_paper_abstract.png" alt="FLOAT paper abstract" width="1000">
@@ -61,7 +63,7 @@ Using the **FLOAT** methodology, the [**IEA 22 MW**](https://github.com/IEAWindS
 - **Validation accuracy:** agreement with **6,468 coupled wind–wave high-fidelity OpenFAST simulations** with a **mean relative error of −8.6%**  
 - **Computational speed-up:** FLOAT removes the need to re-run full aero-hydro-servo-elastic simulations during redesign, cutting computational cost by **several orders of magnitude** compared with traditional fatigue-driven design loops.
 
-The final redesigned tower configuration is openly available here: [**FLOAT-22-280-RWT-Semi**](https://github.com/Joao97ribeiro/FLOAT-22-280-RWT-Semi). Explore the paper's results as **interactive plots** on the [**FLOAT project page**](https://joao97ribeiro.github.io/FLOAT/).
+The final redesigned tower is part of the official IEA 22 MW reference turbine: [**IEA-22-280-RWT**](https://github.com/IEAWindSystems/IEA-22-280-RWT). Explore the paper's results as **interactive plots** on the [**FLOAT project page**](https://joao97ribeiro.github.io/FLOAT/).
 
 The paper introduces the full **FLOAT architecture**:
 
@@ -241,7 +243,7 @@ python test/test_all.py
 
 ## Documentation
 
-The theoretical background and validation of the method are fully presented in the [**FLOAT paper**](https://arxiv.org/abs/2601.01657).  
+The theoretical background and validation of the method are fully presented in the [**FLOAT paper**](https://doi.org/10.1016/j.oceaneng.2026.126285).  
 Practical usage is demonstrated through the [`examples/`](./examples) scripts and inline docstrings provided in this repository.
 
 
@@ -255,23 +257,23 @@ See the [LICENSE](./LICENSE) file for full details or view it online at: [Apache
 
 If you use **FLOAT** in your work, please cite:
 
-> *FLOAT: Fatigue-Aware Design Optimization of Floating Offshore Wind Turbine Towers.*  
+> *FLOAT: Fatigue-aware design optimization of Floating Offshore Wind Turbine towers.*  
 > João Alves Ribeiro, Francisco Pimenta, Bruno Alves Ribeiro, Sérgio M. O. Tavares, Faez Ahmed.  
-> arXiv:2601.01657, 2026.  
-> https://arxiv.org/abs/2601.01657
+> *Ocean Engineering* 362, 126285, 2026.  
+> https://doi.org/10.1016/j.oceaneng.2026.126285
 
 <details>
 <summary>BibTeX</summary>
 
 ```bibtex
-@misc{ribeiro2026floatfatigueawaredesignoptimization,
-      title={FLOAT: Fatigue-Aware Design Optimization of Floating Offshore Wind Turbine Towers}, 
+@article{RIBEIRO2026126285,
+      title={FLOAT: Fatigue-aware design optimization of Floating Offshore Wind Turbine towers},
       author={João Alves Ribeiro and Francisco Pimenta and Bruno Alves Ribeiro and Sérgio M. O. Tavares and Faez Ahmed},
+      journal={Ocean Engineering},
+      volume={362},
+      pages={126285},
       year={2026},
-      eprint={2601.01657},
-      archivePrefix={arXiv},
-      primaryClass={cs.CE},
-      url={https://arxiv.org/abs/2601.01657}, 
+      doi={10.1016/j.oceaneng.2026.126285},
 }
 ```
 </details>
