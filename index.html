@@ -39,9 +39,10 @@
         <span><sup>4</sup>Brown University</span> &nbsp;
         <span><sup>5</sup>University of Aveiro</span>
       </div>
+      <p class="is-size-6" style="margin-top:0.6rem;font-weight:600;color:#294366;">Ocean Engineering, vol. 362, 126285 (2026)</p>
 
       <div class="publication-links" style="margin-top:1.5rem;">
-        <a href="https://arxiv.org/abs/2601.01657" class="button is-rounded is-dark">
+        <a href="https://doi.org/10.1016/j.oceaneng.2026.126285" class="button is-rounded is-dark">
           <span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span>
         </a>
         <a href="https://arxiv.org/abs/2601.01657" class="button is-rounded is-dark">
@@ -50,8 +51,8 @@
         <a href="https://github.com/Joao97ribeiro/FLOAT" class="button is-rounded is-dark">
           <span class="icon"><i class="fab fa-github"></i></span><span>Code</span>
         </a>
-        <a href="https://github.com/Joao97ribeiro/FLOAT-22-280-RWT-Semi" class="button is-rounded is-dark">
-          <span class="icon"><i class="fab fa-github"></i></span><span>Tower</span>
+        <a href="https://github.com/IEAWindSystems/IEA-22-280-RWT" class="button is-rounded is-dark">
+          <span class="icon"><i class="fab fa-github"></i></span><span>Tower (IEA official)</span>
         </a>
       </div>
     </div>
@@ -125,7 +126,7 @@
     <div class="content has-text-justified">
       <p>Upscaling reduces offshore wind costs by enabling larger rotors and nacelles that require taller and stronger towers. In Floating Offshore Wind Turbines (FOWTs), this amplifies fatigue loads due to coupled wind–wave dynamics and platform motion. Conventional fatigue evaluation requires millions of high-fidelity simulations, creating prohibitive computational costs.</p>
       <p>This paper presents <strong>FLOAT</strong> (<em>Fatigue-aware Lightweight Optimization and Analysis for Towers</em>), an approach to accelerate fatigue-aware tower design. It integrates a lightweight fatigue estimator for efficient optimization, a probabilistic wind–wave sampler that reduces the number of simulations, and enhanced high-fidelity simulations enabled by pitch/heave–platform calibration and high-performance computing.</p>
-      <p><strong>FLOAT</strong> is demonstrated on the IEA 22 MW FOWT tower, delivering, to the authors' knowledge, the <a href="https://github.com/Joao97ribeiro/FLOAT-22-280-RWT-Semi">first fatigue-oriented redesign of this model</a>. The redesigned FLOAT 22 MW tower is now <a href="https://github.com/IEAWindSystems/IEA-22-280-RWT/pull/164">part of the official IEA-22-280-RWT reference model repository</a>. Validation against 6,468 simulations shows that the optimized tower extends fatigue life from ∼9 months to 25 years while avoiding resonance, with the fatigue estimator achieving a mean relative error of −8.6%. This improvement requires increased tower mass, yielding the lowest-mass fatigue-compliant design.</p>
+      <p><strong>FLOAT</strong> is demonstrated on the IEA 22 MW FOWT tower, delivering, to the authors' knowledge, the <a href="https://github.com/IEAWindSystems/IEA-22-280-RWT">first fatigue-oriented redesign of this model</a>. The redesigned FLOAT 22 MW tower is now <a href="https://github.com/IEAWindSystems/IEA-22-280-RWT/pull/164">part of the official IEA-22-280-RWT reference model repository</a>. Validation against 6,468 simulations shows that the optimized tower extends fatigue life from ∼9 months to 25 years while avoiding resonance, with the fatigue estimator achieving a mean relative error of −8.6%. This improvement requires increased tower mass, yielding the lowest-mass fatigue-compliant design.</p>
       <p>All results are obtained within the considered fatigue scope: DLC 1.2 under aligned wind–wave conditions for the selected site distributions. <strong>FLOAT</strong> enables reliable and scalable tower design in next-generation FOWTs, generating high-fidelity datasets for data-driven and AI-assisted design methodologies.</p>
     </div>
     <figure class="image">
@@ -231,14 +232,14 @@
       </div>
       <div class="column is-half">
         <div class="box">
-          <p class="title is-5"><i class="fab fa-github"></i> &nbsp;<a href="https://github.com/Joao97ribeiro/FLOAT-22-280-RWT-Semi">FLOAT-22-280-RWT-Semi (tower)</a></p>
+          <p class="title is-5"><i class="fab fa-github"></i> &nbsp;<a href="https://github.com/IEAWindSystems/IEA-22-280-RWT">IEA-22-280-RWT (official, with the FLOAT tower)</a></p>
           <p>The fatigue-redesigned IEA 22 MW semi-submersible tower as a ready-to-use OpenFAST 3.5.2 model + windIO ontology. Drop into your simulation pipeline directly.</p>
         </div>
       </div>
       <div class="column is-half">
         <div class="box">
-          <p class="title is-5"><i class="fas fa-file-pdf"></i> &nbsp;<a href="https://arxiv.org/abs/2601.01657">Paper (arXiv 2601.01657)</a></p>
-          <p>Full methodology, scaling law derivation, validation against 6,468 wind–wave OpenFAST simulations, and the IEA-22-280-RWT redesign case study.</p>
+          <p class="title is-5"><i class="fas fa-file-pdf"></i> &nbsp;<a href="https://doi.org/10.1016/j.oceaneng.2026.126285">Paper (Ocean Engineering, 2026)</a></p>
+          <p>Full methodology, scaling law derivation, validation against 6,468 wind–wave OpenFAST simulations, and the IEA-22-280-RWT redesign case study. Preprint on <a href="https://arxiv.org/abs/2601.01657">arXiv 2601.01657</a>.</p>
         </div>
       </div>
       <div class="column is-half">
@@ -265,14 +266,14 @@
       </div>
     </div>
     <div class="bibtex-block">
-      <pre style="white-space:pre-wrap;"><code id="bibtex-content">@misc{ribeiro2026floatfatigueawaredesignoptimization,
-      title={FLOAT: Fatigue-Aware Design Optimization of Floating Offshore Wind Turbine Towers},
+      <pre style="white-space:pre-wrap;"><code id="bibtex-content">@article{RIBEIRO2026126285,
+      title={FLOAT: Fatigue-aware design optimization of Floating Offshore Wind Turbine towers},
       author={João Alves Ribeiro and Francisco Pimenta and Bruno Alves Ribeiro and Sérgio M. O. Tavares and Faez Ahmed},
+      journal={Ocean Engineering},
+      volume={362},
+      pages={126285},
       year={2026},
-      eprint={2601.01657},
-      archivePrefix={arXiv},
-      primaryClass={cs.CE},
-      url={https://arxiv.org/abs/2601.01657},
+      doi={10.1016/j.oceaneng.2026.126285},
 }</code></pre>
     </div>
   </div>
