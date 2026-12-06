@@ -21,6 +21,14 @@
   </a>
 </p>
 
+> [!IMPORTANT]
+> **The FLOAT tower is now part of the official IEA 22 MW floating reference turbine**
+> ([IEA Wind Task 55 REFWIND](https://iea-wind.org/task55/), merged in [IEA-22-280-RWT PR #164](https://github.com/IEAWindSystems/IEA-22-280-RWT/pull/164), June 2026).
+>
+> From the [IEA Wind Task 55 Annual Report 2025](https://iea-wind.org/annual-report-2025-task-55/):
+> *"…a team at the Massachusetts Institute of Technology (MIT) successfully redesigned the floating tower to address critical fatigue constraints; their new design solution was independently verified by the original Task 55 designers, passed all expert checks…"*
+
+
 <p align="center"><strong>Fast tower fatigue estimation during design optimization, without rerunning high-fidelity simulations.</strong></p>
 
 
@@ -38,20 +46,6 @@ This allows **fatigue-aware analysis and design optimization** to be performed *
 - **Bruno Alves Ribeiro** (TU Delft & Brown University)
 - **Sérgio M. O. Tavares** (University of Aveiro)
 - **Faez Ahmed** (MIT) — [faez@mit.edu](mailto:faez@mit.edu)
-
----
-
-<h3 align="center">The FLOAT-redesigned tower is now part of the official <a href="https://iea-wind.org/task55/">IEA Wind Task 55 REFWIND</a> reference turbine.</h3>
-
-<p align="center">
-  It was merged into the <strong>IEA 22-MW offshore reference wind turbine</strong> in
-  <a href="https://github.com/IEAWindSystems/IEA-22-280-RWT/pull/164">IEAWindSystems/IEA-22-280-RWT PR #164</a> (June 2026).
-</p>
-
-<p align="center">
-  Highlighted in the <a href="https://iea-wind.org/annual-report-2025-task-55/">IEA Wind Task 55 Annual Report 2025</a>:
-  <em>"independently verified by the original Task 55 designers, passed all expert checks"</em>.
-</p>
 
 ---
 
