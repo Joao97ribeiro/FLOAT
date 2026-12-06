@@ -21,7 +21,7 @@
   </a>
 </p>
 
-> [!IMPORTANT]
+> [!NOTE]
 > **The FLOAT tower is now part of the official IEA 22 MW floating reference turbine**
 > ([IEA Wind Task 55 REFWIND](https://iea-wind.org/task55/), merged in [IEA-22-280-RWT PR #164](https://github.com/IEAWindSystems/IEA-22-280-RWT/pull/164), June 2026).
 >
