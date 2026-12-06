@@ -48,6 +48,11 @@ This allows **fatigue-aware analysis and design optimization** to be performed *
   <a href="https://github.com/IEAWindSystems/IEA-22-280-RWT/pull/164">IEAWindSystems/IEA-22-280-RWT PR #164</a> (June 2026).
 </p>
 
+<p align="center">
+  Highlighted in the <a href="https://iea-wind.org/annual-report-2025-task-55/">IEA Wind Task 55 Annual Report 2025</a>:
+  <em>"independently verified by the original Task 55 designers, passed all expert checks"</em>.
+</p>
+
 ---
 
 
